@@ -1,0 +1,9 @@
+.AskAI {
+    font-size: 20px;
+}
+
+.AskAI > input {
+	width: 300px;
+    font-size: 20px;
+}
+

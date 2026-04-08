@@ -1,0 +1,5 @@
+**/node_modules
+**/kittens.postman_collection.json
+**/Dockerfile
+.dockerignore
+compose.yaml
